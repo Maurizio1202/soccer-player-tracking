@@ -1,0 +1,21 @@
+# datasets, contest data and generated outputs
+dataset/
+YoloDataset/
+test_set/
+tracking_results/
+behavior_results/
+runs/
+# contest evaluation tools (not redistributable)
+simulator.py
+evaluation_helper.py
+soccer_common/
+# model weights
+*.pt
+*.pth
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
